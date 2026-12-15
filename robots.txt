@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://psychofict.github.io/ew-guides/sitemap.xml
